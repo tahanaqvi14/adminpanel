@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Manage Coding Problems</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Fredoka Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@700&display=swap"
+        rel="stylesheet" />
+
+    <style>
+        body {
+            font-family: "Fredoka One", cursive;
+            background: linear-gradient(180deg, #8fc6bb 0%, #f9b75a 50%, #f7a72b 100%);
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .arrow {
+            transition: transform 0.3s ease;
+        }
+
+        .rotate-90 {
+            transform: rotate(90deg);
+        }
+
+        /* Smooth dropdown animation */
+        .accordion-content {
+            overflow: hidden;
+            max-height: 0;
+            transition: max-height 0.35s ease;
+        }
+    </style>
+</head>
+
+<body class="min-h-screen flex justify-center py-10 select-none">
+
+    <!-- MAIN WRAPPER (Matches Settings UI) -->
+    <div
+        class=" bg-[#fce9b8] border-4 border-[#7f4f0a] p-6 rounded-3xl shadow-[6px_6px_0_0_#7f4f0a] space-y-6">
+
+        <!-- Header -->
+        <div class="flex justify-between items-center mb-3">
+            <h1 class="text-3xl font-bold text-[#7a4f0a] drop-shadow-sm">Manage Coding Problems</h1>
+
+            <button
+                class="text-xl bg-[#f7b63d] border-4 border-[#7f4f0a] px-3 py-1 rounded-xl shadow-[3px_3px_0_0_#7f4f0a] hover:scale-105 transition">
+                + New
+            </button>
+        </div>
+
+        <!-- Accordion Container (OPTION B LAYOUT) -->
+        <div class="space-y-5">
+
+            <!-- ACCORDION CARD TEMPLATE -->
+            <!-- Card Example #1 -->
+            <div class="bg-[#fff4d6] p-4 rounded-2xl border-4 border-[#7f4f0a] shadow-[4px_4px_0_0_#7f4f0a]">
+
+                <!-- Header Button -->
+                <button class="w-full flex justify-between items-center text-2xl text-[#7a4f0a] accordion-btn">
+                    <span>twoSum()</span>
+                    <span class="arrow text-3xl text-[#7a4f0a]">➤</span>
+                </button>
+
+                <!-- Dropdown Content -->
+                <div class="accordion-content">
+                    <div class="pt-4 space-y-3 text-xl text-[#7a4f0a]">
+
+                        <p><strong>Problem:</strong> Given an array of integers, return the indices of the two numbers that
+                            add up to a target.</p>
+
+                        <p><strong>Function Name:</strong> twoSum</p>
+
+                        <div>
+                            <p class="font-bold">Test Cases:</p>
+                            <ul class="list-disc ml-6">
+                                <li><strong>Input:</strong> [2,7,11,15], target=9 <br> <strong>Output:</strong> [0,1]</li>
+                                <li><strong>Input:</strong> [3,2,4], target=6 <br> <strong>Output:</strong> [1,2]</li>
+                            </ul>
+                        </div>
+
+                        <p><strong>Difficulty:</strong> Easy</p>
+
+                        <div class="space-x-3 pt-2">
+                            <button
+                                class="px-3 py-1 bg-blue-600 text-white rounded-xl shadow-md hover:scale-105 transition">Edit</button>
+                            <button
+                                class="px-3 py-1 bg-red-600 text-white rounded-xl shadow-md hover:scale-105 transition">Delete</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card Example #2 -->
+            <div class="bg-[#fff4d6] p-4 rounded-2xl border-4 border-[#7f4f0a] shadow-[4px_4px_0_0_#7f4f0a]">
+
+                <button class="w-full flex justify-between items-center text-2xl text-[#7a4f0a] accordion-btn">
+                    <span>reverseList()</span>
+                    <span class="arrow text-3xl">➤</span>
+                </button>
+
+                <div class="accordion-content">
+                    <div class="pt-4 space-y-3 text-xl text-[#7a4f0a]">
+
+                        <p><strong>Problem:</strong> Reverse a singly linked list.</p>
+                        <p><strong>Function Name:</strong> reverseList</p>
+
+                        <div>
+                            <p class="font-bold">Test Cases:</p>
+                            <ul class="list-disc ml-6">
+                                <li>Input: [1,2,3,4,5] → Output: [5,4,3,2,1]</li>
+                                <li>Input: [1,2] → Output: [2,1]</li>
+                            </ul>
+                        </div>
+
+                        <p><strong>Difficulty:</strong> Medium</p>
+
+                        <div class="space-x-3 pt-2">
+                            <button
+                                class="px-3 py-1 bg-blue-600 text-white rounded-xl shadow-md hover:scale-105 transition">Edit</button>
+                            <button
+                                class="px-3 py-1 bg-red-600 text-white rounded-xl shadow-md hover:scale-105 transition">Delete</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card Example #3 -->
+            <div class="bg-[#fff4d6] p-4 rounded-2xl border-4 border-[#7f4f0a] shadow-[4px_4px_0_0_#7f4f0a]">
+
+                <button class="w-full flex justify-between items-center text-2xl text-[#7a4f0a] accordion-btn">
+                    <span>LRUCache()</span>
+                    <span class="arrow text-3xl">➤</span>
+                </button>
+
+                <div class="accordion-content">
+                    <div class="pt-4 space-y-3 text-xl text-[#7a4f0a]">
+
+                        <p><strong>Problem:</strong> Implement an LRU cache with O(1) operations.</p>
+                        <p><strong>Function Name:</strong> LRUCache</p>
+
+                        <div>
+                            <p class="font-bold">Test Cases:</p>
+                            <ul class="list-disc ml-6">
+                                <li>Input: ["LRUCache","put","get"], [[1],[2,2],[1]] → Output: [null,null,2]</li>
+                                <li>More complex sequence included.</li>
+                            </ul>
+                        </div>
+
+                        <p><strong>Difficulty:</strong> Hard</p>
+
+                        <div class="space-x-3 pt-2">
+                            <button
+                                class="px-3 py-1 bg-blue-600 text-white rounded-xl shadow-md hover:scale-105 transition">Edit</button>
+                            <button
+                                class="px-3 py-1 bg-red-600 text-white rounded-xl shadow-md hover:scale-105 transition">Delete</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Accordion Script -->
+    <script>
+        document.querySelectorAll(".accordion-btn").forEach((btn) => {
+
+            btn.addEventListener("click", () => {
+                const content = btn.parentElement.querySelector(".accordion-content");
+                const arrow = btn.querySelector(".arrow");
+                const inner = content.children[0];
+
+                if (content.style.maxHeight) {
+                    content.style.maxHeight = null;
+                } else {
+                    content.style.maxHeight = inner.scrollHeight + "px";
+                }
+
+                arrow.classList.toggle("rotate-90");
+            });
+        });
+    </script>
+
+</body>
+
+</html>
